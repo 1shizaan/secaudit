@@ -8,7 +8,7 @@
 ╚═════╝ ╚══════╝ ╚═════╝╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚═╝   ╚═╝
 
 SecAudit — Static Security Scanner for Any Codebase
-Version: 1.0.0 | License: MIT | https://github.com/YOUR_USERNAME/secaudit
+Version: 1.0.0 | License: MIT | https://github.com/1shizaan/secaudit
 
 Checks OWASP Top 10, secrets, auth flaws, injection, misconfigs
 Works on Python · JavaScript · TypeScript · React · FastAPI · Flask · Node
